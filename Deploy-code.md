@@ -20,4 +20,3 @@ If you need some help to remember all the changes you can write `git log --oneli
 This shows how important it is to write good comments everytime you commit code!
 
 The last thing you need to do is to click **Publish release** and you are done.
-
